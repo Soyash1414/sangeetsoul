@@ -1,0 +1,18 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Arial, sans-serif; background:#101010; color:#f3f3f3; min-height:100vh; }
+.topbar { height:62px; padding:0 24px; background:#1b1b1b; border-bottom:2px solid #ff7a00; display:flex; justify-content:space-between; align-items:center; }
+.topbar .brand { color:#ff7a00; font-size:24px; font-weight:700; }
+.topbar a { color:#f2f2f2; text-decoration:none; margin-left:16px; font-size:14px; }
+.register-wrap { padding:24px 16px; }
+.register-card { max-width:860px; margin:0 auto; background:#171717; border:1px solid #2d2d2d; border-radius:10px; padding:22px; }
+.register-card h2 { margin-bottom:12px; color:#ffb066; }
+form { display:flex; flex-direction:column; gap:10px; }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+label { display:block; margin-bottom:6px; font-size:14px; }
+input, select { width:100%; padding:10px; border-radius:6px; border:1px solid #414141; background:#121212; color:#fff; }
+button { margin-top:8px; padding:10px; border:none; border-radius:6px; background:#ff7a00; color:#fff; font-weight:700; cursor:pointer; }
+button:hover { background:#e56f00; }
+.error-box { background:#4a1f1f; color:#ffcccc; border:1px solid #7d3c3c; border-radius:6px; padding:8px 10px; margin-bottom:10px; }
+.footer-text { text-align:center; margin-top:14px; color:#ccc; }
+.footer-text a { color:#ff7a00; text-decoration:none; }
+@media (max-width:760px) { .row { grid-template-columns:1fr; } }

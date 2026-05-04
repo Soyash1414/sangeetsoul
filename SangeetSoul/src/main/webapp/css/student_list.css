@@ -1,0 +1,19 @@
+@charset "UTF-8";
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Arial, sans-serif; background:#111; color:#f2f2f2; min-height:100vh; padding:22px; }
+.container { max-width:1240px; margin:0 auto; }
+.header-flex { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+h2 { font-size:30px; color:#ffb066; }
+h2 span { color:#ff7a00; }
+.stats-badge { background:#2a1f15; border:1px solid #805535; color:#ffcc9a; padding:8px 12px; border-radius:8px; }
+.table-card { background:#191919; border:1px solid #333; border-radius:10px; overflow:auto; }
+table { width:100%; border-collapse:collapse; min-width:980px; }
+th { background:#202020; color:#ffb066; text-transform:uppercase; font-size:12px; letter-spacing:0.04em; padding:12px; text-align:left; }
+td { padding:12px; border-top:1px solid #2f2f2f; color:#ddd; }
+tr:hover td { background:#1f1f1f; }
+.user-name { color:#fff; font-weight:600; }
+.user-handle { color:#aaa; font-size:13px; }
+.program-tag { display:inline-block; background:#2b2b2b; border:1px solid #444; border-radius:999px; padding:4px 10px; font-size:12px; }
+.edit-btn { color:#ff9f4d; text-decoration:none; border:1px solid #7b4d20; border-radius:6px; padding:6px 10px; }
+.edit-btn:hover { background:#ff7a00; color:#fff; border-color:#ff7a00; }
+.empty-state { text-align:center; padding:60px 20px; color:#b9b9b9; }
